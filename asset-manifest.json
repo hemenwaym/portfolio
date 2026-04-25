@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/portfolio/static/css/main.e6c13ad2.css",
+    "main.js": "/portfolio/static/js/main.d762119a.js",
+    "static/media/background.png": "/portfolio/static/media/background.6b9d3f76da40794beb19.png",
+    "static/media/marketing.png": "/portfolio/static/media/marketing.3bd818465d6698b77a73.png",
+    "static/media/quiz.png": "/portfolio/static/media/quiz.ff430115578da554e66f.png",
+    "static/media/exercise.png": "/portfolio/static/media/exercise.a2b49d75f4f499d83476.png",
+    "index.html": "/portfolio/index.html",
+    "main.e6c13ad2.css.map": "/portfolio/static/css/main.e6c13ad2.css.map",
+    "main.d762119a.js.map": "/portfolio/static/js/main.d762119a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.d762119a.js"
+  ]
+}
